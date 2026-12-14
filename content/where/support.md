@@ -1,13 +1,13 @@
 +++
 title = "Support"
 description = "Help with your daily WFH log, automatic recording, corrections and backups."
-updated = "5 November 2026"
+updated = "15 December 2026"
 support_contact = true
 +++
 
 ## Getting started
 
-Qooee Where requires **macOS 14 or later**. The Mac App Store release is being prepared.
+[Get Qooee Where on the Mac App Store]({{< param "store_url" >}}). You’ll need **macOS 14 or later**.
 
 If you have a beta invitation, install [TestFlight for Mac](https://testflight.apple.com/), open the invitation on your Mac and choose **View in TestFlight → Accept → Install**. Use **Update** in TestFlight for later builds. If no build is available, contact us with the message you see.
 

@@ -5,6 +5,8 @@ updated = "15 December 2026"
 support_contact = true
 +++
 
+Using **version 1.1**? [Read the guide to recording and reviewing WFH hours in 1.1](/where/support-1-1/). The instructions below cover **version 1.0**.
+
 ## Getting started
 
 [Get Qooee Where on the Mac App Store]({{< param "store_url" >}}). You’ll need **macOS 14 or later**.
